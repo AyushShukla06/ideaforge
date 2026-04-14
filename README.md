@@ -1,6 +1,6 @@
-# IdeaForge AI 🚀
+# IdeaForge  
 
-IdeaForge AI is a specialized platform tailored for founders, indie hackers, and builders who want to validate their startup ideas *before* writing a single line of code. It aggregates brutally honest AI critiques regarding market constraints, competition, monetization models, and founder-market fit.
+IdeaForge is a specialized platform tailored for founders, indie hackers, and builders who want to validate their startup ideas *before* writing a single line of code. It aggregates brutally honest AI critiques regarding market constraints, competition, monetization models, and founder-market fit.
 
 ## Architecture & Tech Stack
 
